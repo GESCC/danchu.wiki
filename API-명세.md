@@ -124,10 +124,10 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 ```
 
 # Listing
-## Join
+## Select
 ### Select favorite menu for initial user
 ```http
-POST /recommend/favorite
+POST /select/favorite
 ```
 * _Request_
 
