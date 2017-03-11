@@ -122,3 +122,42 @@ SUCCESS { "code":"200", "message":"OK" }
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
 ```
+
+# Listing
+## Join
+### Select favorite menu for initial user
+```http
+POST /
+```
+* _Request_
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+## Recommend
+### Recommend menu
+```http
+POST /recommend
+```
+* _Request_
+
+```json
+{
+"name":"genie"
+}
+```
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
