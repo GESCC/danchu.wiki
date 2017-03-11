@@ -174,3 +174,29 @@ SUCCESS { "code":"200", "message":"OK" }
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
 ```
+
+# Review
+## Submit
+### Submit(modify) a review
+```http
+POST /review
+```
+* _Request_
+
+```json
+{
+"name":"jjeongg94",
+"food":"봉골레 파스타",
+"score":"4.0",
+"message":"It's pretty good"
+}
+```
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
