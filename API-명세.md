@@ -48,7 +48,7 @@ SUCCESS { "code":"200", "message":"OK" }
 FAIL { "code":"500", "message":"Server Internal Error"}
 ```
 
-### verify
+### Verify
 ```http
 GET /account/verify/{verify_key}
 ```
