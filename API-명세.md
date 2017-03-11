@@ -127,9 +127,22 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 ## Join
 ### Select favorite menu for initial user
 ```http
-POST /
+POST /recommend/favorite
 ```
 * _Request_
+
+```json
+[
+{
+"name":"봉골레 파스타",
+"category":"파스타"
+},
+{
+"name":"돌솥비빔밥",
+"category":"비빔밥"
+}
+]
+```
 
 * _Response_
 
