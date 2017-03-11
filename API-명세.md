@@ -47,3 +47,78 @@ SUCCESS { "code":"200", "message":"OK" }
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
 ```
+
+### verify
+```http
+GET /account/verify/{verify_key}
+```
+* _Request_
+{
+"email":"yjs930915@gmail.com"
+}
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Reset password
+```http
+POST /account/reset_password
+```
+* _Request_
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Change password
+```http
+POST /account/change_password
+```
+* _Request_
+
+```json
+{
+"password":"halim1209"
+}
+```
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Change profile_image
+```http
+POST /account/change_profile_image
+```
+* _Request_
+
+```json
+{
+"profile_image":"test.jpg"
+}
+```
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
