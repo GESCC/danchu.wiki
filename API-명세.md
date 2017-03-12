@@ -170,11 +170,11 @@ SUCCESS { "code":"200", "message":"OK" }
 FAIL { "code":"500", "message":"Server Internal Error"}
 ```
 
-# Review
+# Reviews
 ## Submit
-### Submit(modify) a review
+### Submit a review
 ```http
-POST /review
+POST /foods/{foods_id}/reviews
 ```
 * _Request_
 
@@ -191,6 +191,100 @@ POST /review
 
 ```json
 SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Update a review
+```http
+PUT /foods/{foods_id}/reviews/{reviews_id}
+```
+* _Request_
+
+```json
+{
+"name":"jjeongg94",
+"food":"봉골레 파스타",
+"score":"2.0",
+"message":"It's not good"
+}
+```
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Delete a review
+```http
+Delete /foods/{foods_id}/reviews/{reviews_id}
+```
+* _Request_
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Get a review list
+```http
+GET /foods/{foods_id}/reviews
+```
+* _Request_
+
+* _Response_
+
+```json
+SUCCESS 
+{ 
+  "code":"200", 
+  "message":"OK" 
+  "response":[ 
+    {
+      "reviews_id":"1",
+      "name":"jjeongg94",
+      "date":"2015/2/3",
+      "score":"5.0",
+      "message":"good!"
+    }
+  ]
+} 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Get a detail review
+```http
+GET /foods/{foods_id}/reviews/{reviews_id}
+```
+* _Request_
+
+* _Response_
+
+```json
+SUCCESS 
+{ 
+  "code":"200", 
+  "message":"OK" 
+  "response": 
+    {
+      "reviews_id":"1",
+      "name":"jjeongg94",
+      "date":"2015/2/3",
+      "score":"5.0",
+      "message":"good!",
+    }
+} 
 ```
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
