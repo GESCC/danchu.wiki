@@ -52,11 +52,6 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 ```http
 GET /accounts/verify/{verify_key}
 ```
-* _Request_
-{
-"email":"yjs930915@gmail.com"
-}
-
 * _Response_
 
 ```json
