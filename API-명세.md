@@ -280,6 +280,7 @@ GET /foods/{foods_id}/reviews/{reviews_id}
 
 ```json
 SUCCESS { "code":"200", "message":"OK", 
+"result":
 {
 "name":"jjeongg94",
 "food":"봉골레 파스타",
