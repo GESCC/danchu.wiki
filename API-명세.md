@@ -2,7 +2,7 @@
 ## JOIN
 ### Join user
 ```http
-POST /account
+POST /accounts
 ```
 * _Request_
 
@@ -27,7 +27,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Login
 ```http
-POST /account/login
+POST /accounts/login
 ```
 * _Request_
 
@@ -50,7 +50,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Verify
 ```http
-GET /account/verify/{verify_key}
+GET /accounts/verify/{verify_key}
 ```
 * _Request_
 {
@@ -68,7 +68,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Reset password
 ```http
-POST /account/reset_password
+POST /accounts/reset_password
 ```
 * _Request_
 
@@ -83,7 +83,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Change password
 ```http
-POST /account/change_password
+POST /accounts/change_password
 ```
 * _Request_
 
@@ -104,7 +104,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Change profile_image
 ```http
-POST /account/change_profile_image
+POST /accounts/change_profile_image
 ```
 * _Request_
 
