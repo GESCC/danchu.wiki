@@ -122,12 +122,23 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 ## Menu
 ### All menu
 ```http
-GET /foods
+GET /foods?offset=30&limit=10
 ```
 * _Response_
 
 ```json
-SUCCESS { "code":"200", "message":"OK" } 
+SUCCESS { "code":"200", "message":"OK", 
+[{
+"name":"봉골레 파스타",
+"restaurant":"리틀 파스타",
+"score":"2.0"
+},
+{
+"name":"고르곤졸라",
+"restaurant":"리틀 파스타",
+"score":"3.0"
+}]
+} 
 ```
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
@@ -144,7 +155,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### menu of category
 ```http
-GET /foods?category={category}
+GET /foods?category={category}&offset=30&limit=10
 ```
 * _Response_
 
@@ -200,6 +211,7 @@ PUT /foods/{foods_id}/reviews/{reviews_id}
 {
 "name":"jjeongg94",
 "food":"봉골레 파스타",
+"restaurant":"리틀 파스타",
 "score":"2.0",
 "message":"It's not good"
 }
@@ -229,12 +241,27 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Get a review list
 ```http
-GET /foods/{foods_id}/reviews
+GET /foods/{foods_id}/reviews&offset=30&limit=10
 ```
 * _Response_
 
 ```json
-SUCCESS { "code":"200", "message":"OK" } 
+SUCCESS { "code":"200", "message":"OK",
+[{
+"name":"jjeongg94",
+"food":"봉골레 파스타",
+"restaurant":"리틀 파스타",
+"score":"2.0",
+"message":"It's not good"
+},
+{
+"name":"jjeongg94",
+"food":"고르곤졸라",
+"restaurant":"리틀 파스타",
+"score":"3.0",
+"message":"It's not good"
+}]
+} 
 ```
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
@@ -248,7 +275,15 @@ GET /foods/{foods_id}/reviews/{reviews_id}
 
 ```json
 SUCCESS 
-{ "code":"200", "message":"OK" } 
+{ "code":"200", "message":"OK", 
+{
+"name":"jjeongg94",
+"food":"봉골레 파스타",
+"restaurant":"리틀 파스타",
+"score":"2.0",
+"message":"It's not good"
+} 
+} 
 ```
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
