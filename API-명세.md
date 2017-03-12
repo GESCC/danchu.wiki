@@ -118,27 +118,12 @@ SUCCESS { "code":"200", "message":"OK" }
 FAIL { "code":"500", "message":"Server Internal Error"}
 ```
 
-# Listing
-## Select
-### Select favorite menu for initial user
+# List
+## Menu
+### All menu
 ```http
-POST /select/favorite
+GET /foods
 ```
-* _Request_
-
-```json
-[
-{
-"name":"봉골레 파스타",
-"category":"파스타"
-},
-{
-"name":"돌솥비빔밥",
-"category":"비빔밥"
-}
-]
-```
-
 * _Response_
 
 ```json
@@ -146,19 +131,6 @@ SUCCESS { "code":"200", "message":"OK" }
 ```
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
-```
-
-## Recommend
-### Recommend menu
-```http
-POST /recommend
-```
-* _Request_
-
-```json
-{
-"name":"genie"
-}
 ```
 
 * _Response_
@@ -224,8 +196,6 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 ```http
 DELETE /foods/{foods_id}/reviews/{reviews_id}
 ```
-* _Request_
-
 * _Response_
 
 ```json
@@ -239,25 +209,10 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 ```http
 GET /foods/{foods_id}/reviews
 ```
-* _Request_
-
 * _Response_
 
 ```json
-SUCCESS 
-{ 
-  "code":"200", 
-  "message":"OK" 
-  "response":[ 
-    {
-      "reviews_id":"1",
-      "name":"jjeongg94",
-      "date":"2015/2/3",
-      "score":"5.0",
-      "message":"good!"
-    }
-  ]
-} 
+SUCCESS { "code":"200", "message":"OK" } 
 ```
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
@@ -267,24 +222,11 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 ```http
 GET /foods/{foods_id}/reviews/{reviews_id}
 ```
-* _Request_
-
 * _Response_
 
 ```json
 SUCCESS 
-{ 
-  "code":"200", 
-  "message":"OK" 
-  "response":
-    {
-      "reviews_id":"1",
-      "name":"jjeongg94",
-      "date":"2015/2/3",
-      "score":"5.0",
-      "message":"good!",
-    }
-} 
+{ "code":"200", "message":"OK" } 
 ```
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
