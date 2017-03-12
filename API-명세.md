@@ -128,6 +128,7 @@ GET /foods?offset=30&limit=10
 
 ```json
 SUCCESS { "code":"200", "message":"OK", 
+"result":
 [
 {
 "name":"봉골레 파스타",
@@ -249,7 +250,7 @@ GET /foods/{foods_id}/reviews&offset=30&limit=10
 
 ```json
 SUCCESS { "code":"200", "message":"OK",
-[
+"result":[
 {
 "name":"jjeongg94",
 "food":"봉골레 파스타",
