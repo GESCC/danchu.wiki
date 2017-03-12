@@ -128,7 +128,8 @@ GET /foods?offset=30&limit=10
 
 ```json
 SUCCESS { "code":"200", "message":"OK", 
-[{
+[
+{
 "name":"봉골레 파스타",
 "restaurant":"리틀 파스타",
 "score":"2.0"
@@ -137,7 +138,8 @@ SUCCESS { "code":"200", "message":"OK",
 "name":"고르곤졸라",
 "restaurant":"리틀 파스타",
 "score":"3.0"
-}]
+}
+]
 } 
 ```
 ```json
@@ -247,7 +249,8 @@ GET /foods/{foods_id}/reviews&offset=30&limit=10
 
 ```json
 SUCCESS { "code":"200", "message":"OK",
-[{
+[
+{
 "name":"jjeongg94",
 "food":"봉골레 파스타",
 "restaurant":"리틀 파스타",
@@ -260,7 +263,8 @@ SUCCESS { "code":"200", "message":"OK",
 "restaurant":"리틀 파스타",
 "score":"3.0",
 "message":"It's not good"
-}]
+}
+]
 } 
 ```
 ```json
@@ -274,8 +278,7 @@ GET /foods/{foods_id}/reviews/{reviews_id}
 * _Response_
 
 ```json
-SUCCESS 
-{ "code":"200", "message":"OK", 
+SUCCESS { "code":"200", "message":"OK", 
 {
 "name":"jjeongg94",
 "food":"봉골레 파스타",
