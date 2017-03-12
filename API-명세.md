@@ -248,7 +248,7 @@ SUCCESS
 { 
   "code":"200", 
   "message":"OK" 
-  "response":"[ 
+  "response":[ 
     {
       "reviews_id":"1",
       "name":"jjeongg94",
@@ -256,7 +256,7 @@ SUCCESS
       "score":"5.0",
       "message":"good!"
     }
-  ]"
+  ]
 } 
 ```
 ```json
@@ -277,13 +277,13 @@ SUCCESS
   "code":"200", 
   "message":"OK" 
   "response":
-    "{
+    {
       "reviews_id":"1",
       "name":"jjeongg94",
       "date":"2015/2/3",
       "score":"5.0",
       "message":"good!",
-    }"
+    }
 } 
 ```
 ```json
