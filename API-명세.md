@@ -222,7 +222,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Delete a review
 ```http
-Delete /foods/{foods_id}/reviews/{reviews_id}
+DELETE /foods/{foods_id}/reviews/{reviews_id}
 ```
 * _Request_
 
@@ -276,7 +276,7 @@ SUCCESS
 { 
   "code":"200", 
   "message":"OK" 
-  "response": 
+  "response":
     {
       "reviews_id":"1",
       "name":"jjeongg94",
