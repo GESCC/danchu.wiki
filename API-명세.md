@@ -127,20 +127,31 @@ GET /foods?offset=30&limit=10
 * _Response_
 
 ```json
-SUCCESS { "code":"200", "message":"OK", 
-"result":
-[
-{
+SUCCESS { "code":"200", "message":"OK", "result": 
+[ {
+"seq":"1",
 "name":"봉골레 파스타",
+"price":"8000",
+"category":"파스타",
+"avg_score":"2.0",
 "restaurant":"리틀 파스타",
-"score":"2.0"
+"image_main":"pasta.jpg",
+"image_extra":"pasta_thumbnail.jpg",
+"created":"2017-03-13 17:51:51",
+"restaurant_seq":"1"
 },
 {
+"seq":"2",
 "name":"고르곤졸라",
+"price":"8000",
+"category":"pizza",
+"avg_score":"2.0",
 "restaurant":"리틀 파스타",
-"score":"3.0"
-}
-]
+"image_main":"pizza.jpg",
+"image_extra":"pizza_thumbnail.jpg",
+"created":"2017-03-13 17:51:51",
+"restaurant_seq":"1"
+} ]
 } 
 ```
 ```json
@@ -188,8 +199,6 @@ POST /foods/{foods_id}/reviews
 
 ```json
 {
-"name":"jjeongg94",
-"food":"봉골레 파스타",
 "score":"4.0",
 "message":"It's pretty good"
 }
@@ -212,9 +221,6 @@ PUT /foods/{foods_id}/reviews/{reviews_id}
 
 ```json
 {
-"name":"jjeongg94",
-"food":"봉골레 파스타",
-"restaurant":"리틀 파스타",
 "score":"2.0",
 "message":"It's not good"
 }
@@ -249,24 +255,26 @@ GET /foods/{foods_id}/reviews&offset=30&limit=10
 * _Response_
 
 ```json
-SUCCESS { "code":"200", "message":"OK",
-"result":[
-{
-"name":"jjeongg94",
-"food":"봉골레 파스타",
-"restaurant":"리틀 파스타",
-"score":"2.0",
-"message":"It's not good"
+SUCCESS { "code":"200", "message":"OK", "result":
+[ { 
+"seq":"1",
+"score":"2.0", 
+"message":"It's not good",
+"created":"2017-03-13 17:51:51",
+"user_seq":"1", 
+"food_seq":"1", 
+"restaurant_seq":"1"
 },
-{
-"name":"jjeongg94",
-"food":"고르곤졸라",
-"restaurant":"리틀 파스타",
-"score":"3.0",
-"message":"It's not good"
+{ 
+"seq":"1",
+"score":"2.0", 
+"message":"It's not good",
+"created":"2017-03-13 17:51:51",
+"user_seq":"1", 
+"food_seq":"1", 
+"restaurant_seq":"1"
 }
-]
-} 
+] } 
 ```
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
@@ -279,16 +287,7 @@ GET /foods/{foods_id}/reviews/{reviews_id}
 * _Response_
 
 ```json
-SUCCESS { "code":"200", "message":"OK", 
-"result":
-{
-"name":"jjeongg94",
-"food":"봉골레 파스타",
-"restaurant":"리틀 파스타",
-"score":"2.0",
-"message":"It's not good"
-} 
-} 
+SUCCESS { "code":"200", "message":"OK", "result" : { "seq":"1", "score":"2.0", "message":"It's not good", "created":"2017-03-13 17:51:51", "user_seq":"1", "food_seq":"1", "restaurant_seq":"1" } } 
 ```
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
