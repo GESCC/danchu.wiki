@@ -118,16 +118,16 @@ SUCCESS { "code":"200", "message":"OK" }
 FAIL { "code":"500", "message":"Server Internal Error"}
 ```
 
-# List
+# Food
 ## Menu
-### All menu
+### Select menu
 ```http
-GET /foods?offset=30&limit=10
+GET /foods?page={page}
 ```
 * _Response_
 
 ```json
-SUCCESS { "code":"200", "message":"OK", "result": 
+SUCCESS { "code":"200", "message":"OK", "data": 
 [ {
 "seq":"1",
 "name":"봉골레 파스타",
@@ -158,19 +158,51 @@ SUCCESS { "code":"200", "message":"OK", "result":
 FAIL { "code":"500", "message":"Server Internal Error"}
 ```
 
-* _Response_
-
-```json
-SUCCESS { "code":"200", "message":"OK" } 
-```
-```json
-FAIL { "code":"500", "message":"Server Internal Error"}
-```
-
-### menu of category
+### Select menu by category
 ```http
-GET /foods?category={category}&offset=30&limit=10
+GET /foods?page={page}&category={category}
 ```
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK", "data": 
+{
+"seq":"1",
+"name":"봉골레 파스타",
+"price":"8000",
+"category":"파스타",
+"avg_score":"2.0",
+"restaurant":"리틀 파스타",
+"image_main":"pasta.jpg",
+"image_extra":"pasta_thumbnail.jpg",
+"created":"2017-03-13 17:51:51",
+"restaurant_seq":"1"
+}
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+# Restaurant
+## Register
+### Register restaurant
+```http
+POST /restaurant
+```
+* _Request_
+
+```json
+{
+"name":"리틀 파스타",
+"avg_score":0,
+"location_coord":"0,0",
+"location_text":"서울시 노원구 공릉동",
+"phone_number":"02-1234-5678",
+"image_main":"main.jpg",
+"image_extra":"extra.jpg"
+}
+```
+
 * _Response_
 
 ```json
@@ -178,6 +210,61 @@ SUCCESS { "code":"200", "message":"OK" }
 ```
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Select restaurant
+```http
+GET /restaurant/{restaurant_id}
+```
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK", "data": 
+{
+"name":"리틀 파스타",
+"avg_score":0,
+"location_coord":"0,0",
+"location_text":"서울시 노원구 공릉동",
+"phone_number":"02-1234-5678",
+"image_main":"main.jpg",
+"image_extra":"extra.jpg"
+} } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Update restaurant
+```http
+PUT /restaurant/{restaurant_id}
+```
+* _Request_
+
+```json
+{
+"name":"리틀 파스타",
+"avg_score":3.0,
+"location_coord":"0,0",
+"location_text":"서울시 노원구 공릉동",
+"phone_number":"02-1234-5678",
+"image_main":"main.jpg",
+"image_extra":"extra.jpg"
+}
+```
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Delete restaurant
+```http
+POST /restaurant/{restaurant_id}
 ```
 
 * _Response_
