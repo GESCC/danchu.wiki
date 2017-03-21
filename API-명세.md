@@ -187,7 +187,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 ## Register
 ### Register restaurant
 ```http
-POST /restaurant
+POST /restaurants
 ```
 * _Request_
 
@@ -214,7 +214,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Select restaurant
 ```http
-GET /restaurant/{restaurant_id}
+GET /restaurants/{restaurant_id}
 ```
 
 * _Response_
@@ -237,7 +237,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Update restaurant
 ```http
-PUT /restaurant/{restaurant_id}
+PUT /restaurants/{restaurant_id}
 ```
 * _Request_
 
@@ -264,7 +264,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Delete restaurant
 ```http
-POST /restaurant/{restaurant_id}
+POST /restaurants/{restaurant_id}
 ```
 
 * _Response_
