@@ -222,6 +222,7 @@ GET /restaurants/{restaurant_id}
 ```json
 SUCCESS { "code":"200", "message":"OK", "data": 
 {
+"seq":"1",
 "name":"리틀 파스타",
 "avg_score":0,
 "location_coord":"0,0",
