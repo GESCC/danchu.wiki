@@ -42,10 +42,11 @@ POST /accounts/login
 * _Response_
 
 ```json
-SUCCESS { "code":"200", "message":"OK" } 
+SUCCESS { "code":"900", "message":"success login" } 
 ```
 ```json
-FAIL { "code":"500", "message":"Server Internal Error"}
+FAIL { "code":"901", "message":"Not exist email"}
+FAIL { "code":"902", "message":"Not correct password"}
 ```
 
 ### Verify
