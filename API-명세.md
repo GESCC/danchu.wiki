@@ -230,7 +230,32 @@ SUCCESS { "code":"200", "message":"OK", "data":
 "location_text":"서울시 노원구 공릉동",
 "phone_number":"02-1234-5678",
 "image_main":"main.jpg",
-"image_extra":"extra.jpg"
+"image_extra":"extra.jpg",
+"food":
+[ {
+"seq":"1",
+"name":"봉골레 파스타",
+"price":"8000",
+"category":"파스타",
+"avg_score":"2.0",
+"restaurant":"리틀 파스타",
+"image_main":"pasta.jpg",
+"image_extra":"pasta_thumbnail.jpg",
+"created":"2017-03-13 17:51:51",
+"restaurant_seq":"1"
+},
+{
+"seq":"2",
+"name":"고르곤졸라",
+"price":"8000",
+"category":"pizza",
+"avg_score":"2.0",
+"restaurant":"리틀 파스타",
+"image_main":"pizza.jpg",
+"image_extra":"pizza_thumbnail.jpg",
+"created":"2017-03-13 17:51:51",
+"restaurant_seq":"1"
+} ]
 } } 
 ```
 ```json
