@@ -121,6 +121,33 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 # Food
 ## Menu
+### Register menu
+```http
+POST /foods
+```
+* _Request_
+
+```json
+{
+"name":"봉골레 파스타",
+"price":"8000",
+"category":"파스타",
+"avg_score":"0.0",
+"image_main":"pasta.jpg",
+"image_extra":"pasta_thumbnail.jpg",
+"restaurant_seq":"1"
+}
+```
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" }
+```
+```json
+FAIL { "code":"500", "message":"Duplicated name"}
+```
+
 ### Select menu
 ```http
 GET /foods?page={page}
@@ -135,7 +162,6 @@ SUCCESS { "code":"200", "message":"OK", "data":
 "price":"8000",
 "category":"파스타",
 "avg_score":"2.0",
-"restaurant":"리틀 파스타",
 "image_main":"pasta.jpg",
 "image_extra":"pasta_thumbnail.jpg",
 "created":"2017-03-13 17:51:51",
@@ -147,7 +173,6 @@ SUCCESS { "code":"200", "message":"OK", "data":
 "price":"8000",
 "category":"pizza",
 "avg_score":"2.0",
-"restaurant":"리틀 파스타",
 "image_main":"pizza.jpg",
 "image_extra":"pizza_thumbnail.jpg",
 "created":"2017-03-13 17:51:51",
@@ -173,12 +198,52 @@ SUCCESS { "code":"200", "message":"OK", "data":
 "price":"8000",
 "category":"파스타",
 "avg_score":"2.0",
-"restaurant":"리틀 파스타",
 "image_main":"pasta.jpg",
 "image_extra":"pasta_thumbnail.jpg",
 "created":"2017-03-13 17:51:51",
 "restaurant_seq":"1"
 }
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Update menu
+```http
+PUT /foods/{food_id}
+```
+* _Request_
+
+```json
+{
+"name":"봉골레 파스타",
+"price":"8000",
+"avg_score":"2.0",
+"image_main":"pasta.jpg",
+"image_extra":"pasta_thumbnail.jpg",
+"created":"2017-03-13 17:51:51",
+"restaurant_seq":"1"
+}
+```
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
+```
+```json
+FAIL { "code":"500", "message":"Server Internal Error"}
+```
+
+### Delete restaurant
+```http
+POST /foods/{food_id}
+```
+
+* _Response_
+
+```json
+SUCCESS { "code":"200", "message":"OK" } 
 ```
 ```json
 FAIL { "code":"500", "message":"Server Internal Error"}
@@ -210,7 +275,7 @@ POST /restaurants
 SUCCESS { "code":"200", "message":"OK" } 
 ```
 ```json
-FAIL { "code":"500", "message":"Server Internal Error"}
+FAIL { "code":"500", "message":"Duplicated name"}
 ```
 
 ### Select restaurant
@@ -291,7 +356,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Delete restaurant
 ```http
-POST /restaurants/{restaurant_id}
+DELETE /restaurants/{restaurant_id}
 ```
 
 * _Response_
