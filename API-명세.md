@@ -235,9 +235,9 @@ SUCCESS { "code":"200", "message":"OK" }
 FAIL { "code":"500", "message":"Server Internal Error"}
 ```
 
-### Delete restaurant
+### Delete menu
 ```http
-POST /foods?name={name}&restaurantseq={restaurant_seq}
+DELETE /foods?name={name}&restaurantseq={restaurant_seq}
 ```
 
 * _Response_
@@ -356,7 +356,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Delete restaurant
 ```http
-DELETE /restaurants/{name}
+DELETE /restaurants/{restaurnat_name}
 ```
 
 * _Response_
