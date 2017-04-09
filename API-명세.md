@@ -237,7 +237,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Delete restaurant
 ```http
-POST /foods/{food_id}
+POST /foods?name={name}&restaurantseq={restaurant_seq}
 ```
 
 * _Response_
@@ -356,7 +356,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Delete restaurant
 ```http
-DELETE /restaurants/{restaurant_id}
+DELETE /restaurants/{name}
 ```
 
 * _Response_
