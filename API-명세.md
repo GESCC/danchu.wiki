@@ -356,7 +356,7 @@ FAIL { "code":"500", "message":"Server Internal Error"}
 
 ### Delete restaurant
 ```http
-DELETE /restaurants/{restaurnat_name}
+DELETE /restaurants/{restaurant_name}
 ```
 
 * _Response_
